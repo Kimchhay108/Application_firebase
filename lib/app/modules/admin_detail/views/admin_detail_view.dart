@@ -26,7 +26,7 @@ class AdminDetailView extends GetView<AdminDetailController> {
           IconButton(
             icon: const Icon(Icons.edit),
             onPressed: () {
-              // Navigate to update screen
+              
               Get.to(() => UpdateScreenView(), arguments: productId);
             },
           ),
@@ -44,7 +44,7 @@ class AdminDetailView extends GetView<AdminDetailController> {
             return const Center(child: CircularProgressIndicator());
           }
 
-          // Get product data
+         
           Map<String, dynamic> data =
               snapshot.data!.data() as Map<String, dynamic>;
 
